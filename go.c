@@ -29,10 +29,17 @@ extern Event *getEvent(Touchscreen touchscreen);
 typedef AnyType EventListener;
 typedef (void *) addEventListener(Widget *widget, Event *event);
 
-typedef AnyType WebWorker;
+typedef AnyType Server;
+typedef AnyType Signal;
+typedef AnyType Client;
 
 void appMain(int argc, char *argv[]) {
   Widget *goBan = RegisterWidget(webApp, createGobanElement);
   EventListener *gobanEventListener = addEventListener(goBan, AnyEvent);
 }
 
+void onSignal() {
+  // TODO listen to events on all active widgets
+}
+
+}
