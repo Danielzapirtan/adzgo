@@ -28,3 +28,11 @@ typedef AnyType Event;
 extern Event *getEvent(Touchscreen touchscreen);
 typedef AnyType EventListener;
 typedef (void *) addEventListener(Widget *widget, Event *event);
+
+typedef AnyType WebWorker;
+
+void appMain(int argc, char *argv[]) {
+  Widget *goBan = RegisterWidget(webApp, createGobanElement);
+  EventListener *gobanEventListener = addEventListener(goBan, AnyEvent);
+}
+
