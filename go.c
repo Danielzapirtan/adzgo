@@ -15,3 +15,7 @@ typedef AnyType App;
 typedef AnyType Mock;
 
 const Mock mock = 1;
+
+typedef UserInterface *WidGet;
+
+UserInterface webApp;
