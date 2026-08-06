@@ -9,3 +9,7 @@ typedef AnyType Evaluator;
 typedef AnyType SearchTree;
 
 extern Value eval(Board board);
+
+typedef AnyType UserInterface;
+typedef AnyType App;
+
