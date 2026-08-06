@@ -4,7 +4,8 @@
 typedef void *AnyType;
 
 typedef AnyType Board;
+typedef AnyType Value;
 typedef AnyType Evaluator;
 typedef AnyType SearchTree;
 
-extern int eval(Board board);
+extern Value eval(Board board);
