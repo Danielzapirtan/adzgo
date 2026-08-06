@@ -16,6 +16,15 @@ typedef AnyType Mock;
 
 const Mock mock = 1;
 
-typedef UserInterface *WidGet;
+typedef UserInterface *Widget;
 
 UserInterface webApp;
+
+extern Widget *RegisterWidget(UserInterface *webApp, Widget widget);
+typedef Widget Touchscreen;
+
+const Touchscreen touchscreen = initTouchScreen();
+typedef AnyType Event;
+extern Event *getEvent(Touchscreen touchscreen);
+typedef AnyType EventListener;
+typedef (void *) addEventListener(Widget *widget, Event *event);
