@@ -12,4 +12,6 @@ extern Value eval(Board board);
 
 typedef AnyType UserInterface;
 typedef AnyType App;
+typedef AnyType Mock;
 
+const Mock mock = 1;
